@@ -1,0 +1,403 @@
+{
+  "timestamp": "2026-03-23T09:31:49.493Z",
+  "reason": "compaction",
+  "status": {
+    "version": "2.0",
+    "lastUpdated": "2026-03-23T08:45:15.928Z",
+    "activeFeatures": [
+      "senior-call-assistant",
+      "constants",
+      "store",
+      "navigation",
+      "ai",
+      "stt",
+      "call",
+      "home",
+      "send"
+    ],
+    "primaryFeature": "senior-call-assistant",
+    "features": {
+      "senior-call-assistant": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:27:12.083Z",
+          "lastUpdated": "2026-03-23T08:42:00.527Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\shared\\hooks\\useTTS.ts"
+      },
+      "constants": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:27:18.994Z",
+          "lastUpdated": "2026-03-23T08:27:40.883Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\shared\\constants\\strings.ts"
+      },
+      "store": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:28:12.833Z",
+          "lastUpdated": "2026-03-23T08:28:24.200Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\store\\messageStore.ts"
+      },
+      "navigation": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:28:54.407Z",
+          "lastUpdated": "2026-03-23T08:43:16.678Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\navigation\\AppNavigator.tsx"
+      },
+      "ai": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:35:12.696Z",
+          "lastUpdated": "2026-03-23T08:35:45.717Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\services\\ai\\index.ts"
+      },
+      "stt": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:35:49.917Z",
+          "lastUpdated": "2026-03-23T08:36:02.188Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\services\\stt\\DeviceSTTService.ts"
+      },
+      "call": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:40:36.016Z",
+          "lastUpdated": "2026-03-23T08:40:36.016Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\features\\call\\useCall.ts"
+      },
+      "home": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:40:46.930Z",
+          "lastUpdated": "2026-03-23T08:41:14.519Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\features\\home\\HomeScreen.tsx"
+      },
+      "send": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-23T08:43:38.224Z",
+          "lastUpdated": "2026-03-23T08:45:15.928Z"
+        },
+        "lastFile": "C:\\Users\\USER\\Desktop\\Project\\private\\senior-call-assistant\\app\\src\\features\\message\\send\\MessageConfirmScreen.tsx"
+      }
+    },
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-03-23T08:05:55.805Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-03-23T08:45:15.928Z"
+    },
+    "history": [
+      {
+        "timestamp": "2026-03-23T08:27:12.083Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:27:18.994Z",
+        "feature": "constants",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:27:28.126Z",
+        "feature": "constants",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:27:40.883Z",
+        "feature": "constants",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:27:44.499Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:27:48.704Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:27:52.761Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:28:12.833Z",
+        "feature": "store",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:28:19.511Z",
+        "feature": "store",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:28:24.200Z",
+        "feature": "store",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:28:54.407Z",
+        "feature": "navigation",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:35:12.696Z",
+        "feature": "ai",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:35:40.442Z",
+        "feature": "ai",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:35:45.717Z",
+        "feature": "ai",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:35:49.917Z",
+        "feature": "stt",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:36:02.188Z",
+        "feature": "stt",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:36:22.882Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:36:34.703Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:36:40.036Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:36:57.249Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:37:05.949Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:37:14.974Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:38:01.286Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:38:06.294Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:39:04.216Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:39:17.038Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:39:35.869Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:39:47.696Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:39:55.728Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:40:36.017Z",
+        "feature": "call",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:40:46.930Z",
+        "feature": "home",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:41:14.519Z",
+        "feature": "home",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:41:22.791Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:41:27.243Z",
+        "feature": "navigation",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:41:31.627Z",
+        "feature": "navigation",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:42:00.527Z",
+        "feature": "senior-call-assistant",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:43:16.678Z",
+        "feature": "navigation",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:43:38.224Z",
+        "feature": "send",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:44:05.682Z",
+        "feature": "send",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:44:35.726Z",
+        "feature": "send",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:44:52.010Z",
+        "feature": "send",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-23T08:45:15.928Z",
+        "feature": "send",
+        "phase": "do",
+        "action": "updated"
+      }
+    ]
+  }
+}

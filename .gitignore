@@ -1,0 +1,32 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native
+app/node_modules/
+app/.expo/
+app/dist/
+
+# Android
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+app/android/*.keystore
+*.jks
+
+# iOS
+app/ios/build/
+app/ios/Pods/
+app/ios/*.xcworkspace
+
+# Misc
+.DS_Store
+.env
+.env.local
+*.log
+
+# Claude
+.claude/

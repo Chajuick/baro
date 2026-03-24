@@ -1,0 +1,18 @@
+import { useState, useEffect } from 'react';
+import NetInfo from '@react-native-community/netinfo';
+
+// @react-native-community/netinfo 별도 설치 필요
+// npm install @react-native-community/netinfo
+
+export function useNetworkStatus() {
+  const [isOnline, setIsOnline] = useState(true);
+
+  useEffect(() => {
+    const unsubscribe = NetInfo.addEventListener((state) => {
+      setIsOnline(state.isConnected ?? true);
+    });
+    return () => unsubscribe();
+  }, []);
+
+  return { isOnline };
+}
